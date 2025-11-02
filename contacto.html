@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contactanos - Silver Sea está en Playa Grande, Mar del Plata">
+    <title>Contacto - Silver Sea</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/contacto.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo-container">
+                <img src="imagenes/logo.png" alt="Silver Sea Logo" class="logo">
+                <span class="brand-name">Silver Sea</span>
+            </div>
+            
+            <nav>
+                <button class="menu-toggle" aria-label="Abrir menú">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="productos.html">Productos</a></li>
+                    <li><a href="promociones.html">Promociones</a></li>
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="contacto.html" class="active">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="main-content">
+        <!-- HERO -->
+        <section class="contacto-hero" style="background: none; padding: 0;">
+            <div style="position: relative; width: 100%; height: 500px; overflow: hidden;">
+                <img src="imagenes/banner.jpg" alt="Silver Sea Banner" style="width: 100%; height: 100%; object-fit: cover;">
+                <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(135deg, rgba(255, 244, 214, 0.4) 0%, rgba(255, 223, 211, 0.4) 100%); display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 30px;">
+                    <h1 style="font-family: 'Cormorant Garamond', serif; font-size: 56px; font-weight: 700; color: #FFFFFF; text-shadow: 3px 3px 15px rgba(0, 0, 0, 0.9), 0 0 30px rgba(0, 0, 0, 0.6); margin-bottom: 15px;"> Contactanos
+                    </h1>
+                    <p style="font-size: 20px; color: #FFFFFF; text-shadow: 2px 2px 12px rgba(0, 0, 0, 0.8), 0 0 20px rgba(0, 0, 0, 0.5);"> Estamos acá para ayudarte con cualquier consulta
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- FORMULARIO E INFO -->
+        <section class="section">
+            <div class="container">
+                <div class="contacto-layout">
+                    <!-- FORMULARIO -->
+                    <div class="contacto-form">
+                        <h2>Envianos un mensaje</h2>
+                        <p>Completá el formulario y te responderemos a la brevedad</p>
+                        
+                        <form id="contacto-form">
+                            <div class="form-group">
+                                <label for="nombre">Nombre completo *</label>
+                                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="telefono">Teléfono</label>
+                                <input type="tel" id="telefono" name="telefono" placeholder="+54 9 11 1234-5678">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="asunto">Asunto *</label>
+                                <select id="asunto" name="asunto" required>
+                                    <option value="">Seleccioná un asunto</option>
+                                    <option value="consulta">Consulta sobre productos</option>
+                                    <option value="pedido">Estado de mi pedido</option>
+                                    <option value="cambio">Cambio o devolución</option>
+                                    <option value="mayorista">Compra mayorista</option>
+                                    <option value="otro">Otro</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="mensaje">Mensaje *</label>
+                                <textarea id="mensaje" name="mensaje" placeholder="Contanos en qué podemos ayudarte..." required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn-submit">Enviar Mensaje</button>
+
+                            <div class="form-mensaje" id="form-mensaje"></div>
+                        </form>
+                    </div>
+
+                    <!-- INFO CONTACTO -->
+                    <div class="contacto-info">
+                        <div class="info-card">
+                            <h3>Información de Contacto</h3>
+                            
+                            <div class="info-item">
+                                <div class="info-icono">📍</div>
+                                <div class="info-texto">
+                                    <div class="info-label">Dirección</div>
+                                    <div class="info-valor">
+                                        Playa Grande<br>
+                                        Mar del Plata, Buenos Aires<br>
+                                        Argentina
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="info-icono">📧</div>
+                                <div class="info-texto">
+                                    <div class="info-label">Email</div>
+                                    <div class="info-valor">
+                                        <a href="mailto:info@silversea.com.ar">info@silversea.com.ar</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="info-icono">📱</div>
+                                <div class="info-texto">
+                                    <div class="info-label">Teléfono / WhatsApp</div>
+                                    <div class="info-valor">
+                                        <a href="tel:+5492235551234">+54 9 223 555-1234</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="info-icono">⏰</div>
+                                <div class="info-texto">
+                                    <div class="info-label">Horarios de Atención</div>
+                                    <div class="info-valor">
+                                        <ul class="horarios-lista">
+                                            <li>
+                                                <span class="horarios-dia">Lunes a Viernes</span>
+                                                <span class="horarios-horas">10:00 - 19:00</span>
+                                            </li>
+                                            <li>
+                                                <span class="horarios-dia">Sábados</span>
+                                                <span class="horarios-horas">10:00 - 14:00</span>
+                                            </li>
+                                            <li>
+                                                <span class="horarios-dia">Domingos</span>
+                                                <span class="horarios-horas">Cerrado</span>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div style="margin-top: 30px;">
+                                <div class="info-label" style="margin-bottom: 15px;">Seguinos en Redes</div>
+                                <div class="redes-sociales">
+                                    <a href="#" class="red-social" aria-label="Instagram">📷</a>
+                                    <a href="#" class="red-social" aria-label="Facebook">📘</a>
+                                    <a href="#" class="red-social" aria-label="WhatsApp">💬</a>
+                                    <a href="#" class="red-social" aria-label="TikTok">🎵</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MAPA -->
+        <section class="section" style="background: var(--color-gris-claro); padding: 80px 0;">
+            <div class="container">
+                <div class="mapa-container">
+                    <h3>¿Cómo llegar?</h3>
+                    <p style="color: var(--color-gris-oscuro); margin-bottom: 20px;">
+                        Visitanos en nuestro local de Playa Grande, Mar del Plata. Estamos a pasos del mar, 
+                        en una de las zonas más lindas de la ciudad.
+                    </p>
+                    <div class="mapa-wrapper">
+                        <!-- Mapa de Google Maps centrado en Playa Grande, Mar del Plata -->
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3142.8623607089!2d-57.54396248464819!3d-38.01035797971635!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9584dc33b29ce85f%3A0xf8f3c6e1d7e0e0e0!2sPlaya%20Grande%2C%20Mar%20del%20Plata%2C%20Buenos%20Aires%2C%20Argentina!5e0!3m2!1ses!2sar!4v1635789012345!5m2!1ses!2sar" 
+                            allowfullscreen="" 
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PREGUNTAS FRECUENTES -->
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">Preguntas Frecuentes</h2>
+                <p class="section-subtitle">
+                    Las respuestas a las consultas más comunes
+                </p>
+
+                <div class="faq-section">
+                    <div class="faq-item">
+                        <button class="faq-pregunta" onclick="toggleFAQ(this)">
+                            <span>¿Realizan envíos a todo el país?</span>
+                            <span class="faq-icono">+</span>
+                        </button>
+                        <div class="faq-respuesta">
+                            <div class="faq-respuesta-contenido">
+                                Sí, realizamos envíos a todo el país a través de correo argentino y transporte privado. 
+                                Los tiempos de entrega varían según la zona: CABA y GBA (2-3 días hábiles), Interior 
+                                (4-7 días hábiles). El costo de envío se calcula según el peso y destino.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-pregunta" onclick="toggleFAQ(this)">
+                            <span>¿Cuál es la política de cambios y devoluciones?</span>
+                            <span class="faq-icono">+</span>
+                        </button>
+                        <div class="faq-respuesta">
+                            <div class="faq-respuesta-contenido">
+                                Aceptamos cambios y devoluciones dentro de los 15 días de recibido el producto, 
+                                siempre que esté en perfectas condiciones con su packaging original. El cambio es 
+                                sin cargo. Para devoluciones, reintegramos el monto menos el costo de envío. 
+                                Joyas personalizadas no admiten cambio.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-pregunta" onclick="toggleFAQ(this)">
+                            <span>¿Las joyas vienen con garantía?</span>
+                            <span class="faq-icono">+</span>
+                        </button>
+                        <div class="faq-respuesta">
+                            <div class="faq-respuesta-contenido">
+                                Todas nuestras joyas cuentan con 6 meses de garantía contra defectos de fabricación. 
+                                La garantía no cubre daños por mal uso, desgaste natural o pérdida. Te recomendamos 
+                                cuidar tus joyas evitando el contacto con perfumes, agua y químicos.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-pregunta" onclick="toggleFAQ(this)">
+                            <span>¿Puedo comprar al por mayor?</span>
+                            <span class="faq-icono">+</span>
+                        </button>
+                        <div class="faq-respuesta">
+                            <div class="faq-respuesta-contenido">
+                                Sí, ofrecemos precios especiales para compras mayoristas. Para negocios, boutiques 
+                                o revendedores, contáctanos por email a ventas@silversea.com.ar o por WhatsApp. 
+                                El pedido mínimo mayorista es de 10 unidades con descuentos del 20% al 40% según 
+                                el volumen.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-pregunta" onclick="toggleFAQ(this)">
+                            <span>¿Ofrecen packaging de regalo?</span>
+                            <span class="faq-icono">+</span>
+                        </button>
+                        <div class="faq-respuesta">
+                            <div class="faq-respuesta-contenido">
+                                ¡Sí! Todas nuestras joyas vienen en un hermoso packaging de regalo sin cargo adicional, 
+                                perfecto para sorprender a esa persona especial. Incluye caja de marca, bolsa de 
+                                organza y tarjeta personalizable. Si necesitás algo especial, consultanos.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-pregunta" onclick="toggleFAQ(this)">
+                            <span>¿Cómo cuido mis joyas de plata con baño de oro?</span>
+                            <span class="faq-icono">+</span>
+                        </button>
+                        <div class="faq-respuesta">
+                            <div class="faq-respuesta-contenido">
+                                Para mantener tus joyas en perfectas condiciones: Evitá el contacto con perfumes, 
+                                cremas y agua. Guardálas en lugares secos y en su bolsa de organza. Limpialas con 
+                                un paño suave y seco. No uses productos químicos. Si las cuidas bien, te durarán 
+                                muchos años manteniendo su brillo.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="section" style="background: linear-gradient(135deg, var(--color-rosa-medio) 0%, var(--color-lila-medio) 100%); padding: 80px 0;">
+            <div class="container" style="text-align: center;">
+                <h2 style="font-family: var(--fuente-titulo); font-size: 42px; font-weight: 700; color: var(--color-blanco); margin-bottom: 20px;">
+                    ¿Lista para encontrar tu joya perfecta?
+                </h2>
+                <p style="font-size: 18px; color: var(--color-blanco); max-width: 600px; margin: 0 auto 30px; opacity: 0.95;">
+                    Explorá nuestra colección completa de joyas exclusivas
+                </p>
+                <a href="productos.html" class="btn" style="background: var(--color-blanco); color: var(--color-negro); padding: 18px 45px; display: inline-block;">
+                    Ver Productos
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Silver Sea</h3>
+                    <p>Joyas exclusivas que cuentan tu historia. Diseños únicos hechos con amor y dedicación.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <p>📍 Playa Grande, Mar del Plata</p>
+                    <p>📧 info@silversea.com.ar</p>
+                    <p>📱 +54 9 223 555-1234</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Navegación</h3>
+                    <a href="index.html">Inicio</a>
+                    <a href="productos.html">Productos</a>
+                    <a href="promociones.html">Promociones</a>
+                    <a href="nosotros.html">Nosotros</a>
+                    <a href="contacto.html">Contacto</a>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Seguinos</h3>
+                    <p>Conectate con nosotros en redes sociales</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="WhatsApp">💬</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Silver Sea. Todos los derechos reservados. | Diseñado con 💖 en Mar del Plata</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Menú móvil
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navMenu = document.querySelector('.nav-menu');
+
+        menuToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            menuToggle.classList.toggle('active');
+        });
+
+        document.querySelectorAll('.nav-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                menuToggle.classList.remove('active');
+            });
+        });
+
+        // Toggle FAQ
+        function toggleFAQ(button) {
+            const faqItem = button.parentElement;
+            const estaActivo = faqItem.classList.contains('activo');
+            
+            // Cerrar todos los otros FAQs
+            document.querySelectorAll('.faq-item').forEach(item => {
+                item.classList.remove('activo');
+            });
+            
+            // Abrir/cerrar el clickeado
+            if (!estaActivo) {
+                faqItem.classList.add('activo');
+            }
+        }
+
+        // Manejo del formulario
+        document.getElementById('contacto-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const mensaje = document.getElementById('form-mensaje');
+            const nombre = document.getElementById('nombre').value;
+            const email = document.getElementById('email').value;
+            const asunto = document.getElementById('asunto').value;
+            const mensajeTexto = document.getElementById('mensaje').value;
+            
+            // Validación simple
+            if (!nombre || !email || !asunto || !mensajeTexto) {
+                mensaje.className = 'form-mensaje error';
+                mensaje.textContent = '⚠️ Por favor completá todos los campos obligatorios.';
+                return;
+            }
+            
+            // Simulación de envío (en producción se conectaría a un backend)
+            mensaje.className = 'form-mensaje exito';
+            mensaje.textContent = `✅ ¡Gracias ${nombre}! Tu mensaje ha sido enviado. Te responderemos a ${email} a la brevedad.`;
+            
+            // Limpiar formulario
+            this.reset();
+            
+            // Ocultar mensaje después de 5 segundos
+            setTimeout(() => {
+                mensaje.style.display = 'none';
+            }, 5000);
+        });
+    </script>
+</body>
+</html>

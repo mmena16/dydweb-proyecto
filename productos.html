@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explorá nuestra colección completa de joyas exclusivas - Silver Sea">
+    <title>Productos - Silver Sea</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/productos.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo-container">
+                <img src="imagenes/logo.png" alt="Silver Sea Logo" class="logo">
+                <span class="brand-name">Silver Sea</span>
+            </div>
+            
+            <nav>
+                <button class="menu-toggle" aria-label="Abrir menú">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="productos.html" class="active">Productos</a></li>
+                    <li><a href="promociones.html">Promociones</a></li>
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="main-content">
+        <!-- HERO PRODUCTOS -->
+        <section class="productos-hero" style="background: none; padding: 0;">
+            <div style="position: relative; width: 100%; height: 500px; overflow: hidden;">
+                <img src="imagenes/banner.jpg" alt="Silver Sea Banner" style="width: 100%; height: 100%; object-fit: cover;">
+                <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(135deg, rgba(255, 180, 209, 0.3) 0%, rgba(212, 187, 255, 0.3) 100%); display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 30px;">
+                    <h1 style="font-family: 'Cormorant Garamond', serif; font-size: 56px; font-weight: 700; color: #FFFFFF; text-shadow: 3px 3px 15px rgba(0, 0, 0, 0.9), 0 0 30px rgba(0, 0, 0, 0.6); margin-bottom: 15px;"> Nuestra Colección
+                    </h1>
+                    <p style="font-size: 20px; color: #FFFFFF; text-shadow: 2px 2px 12px rgba(0, 0, 0, 0.8), 0 0 20px rgba(0, 0, 0, 0.5);">Joyas diseñadas para acompañarte en cada momento especial
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRODUCTOS -->
+        <div class="container">
+            <!-- FILTROS DE CATEGORÍA -->
+            <div class="menu-categorias">
+                <button class="btn-categoria activo" onclick="filtrarCategoria('todas')">Todas</button>
+                <button class="btn-categoria" onclick="filtrarCategoria('collares')">Collares</button>
+                <button class="btn-categoria" onclick="filtrarCategoria('anillos')">Anillos</button>
+                <button class="btn-categoria" onclick="filtrarCategoria('aros')">Aros</button>
+                <button class="btn-categoria" onclick="filtrarCategoria('pulseras')">Pulseras</button>
+                <button class="btn-categoria" onclick="filtrarCategoria('tobilleras')">Tobilleras</button>
+            </div>
+
+            <!-- CONTADOR DE PRODUCTOS -->
+            <div class="productos-contador">
+                Mostrando <strong id="contador-productos">30</strong> productos
+            </div>
+
+            <!-- GRID DE PRODUCTOS -->
+            <div class="productos">
+                <!-- COLLARES -->
+                <div class="producto" data-id="1" data-categoria="collares">
+                    <span class="categoria-badge">Collar</span>
+                    <div class="foto-producto">
+                        <img src="imagenes/collar_1.jpg" alt="Collar Playero">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Collar Playero</h3>
+                        <p class="producto-descripcion">Collar delicado con colgante de perla natural y cadena ajustable en baño de oro. Perfecto para un look casual y veraniego.</p>
+                        <p class="precio">$28.500</p>
+                    </div>
+                </div>
+
+                <div class="producto" data-id="2" data-categoria="collares">
+                    <span class="categoria-badge">Collar</span>
+                    <div class="foto-producto">
+                        <img src="imagenes/collar_2.jpg" alt="Choker White Dots">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Choker White Dots</h3>
+                        <p class="producto-descripcion">Gargantilla moderna con detalles de perlas blancas espaciadas. Diseño minimalista que se adapta a cualquier ocasión.</p>
+                        <p class="precio">$26.800</p>
+                    </div>
+                </div>
+
+                <div class="producto" data-id="3" data-categoria="collares">
+                    <span class="categoria-badge">Collar</span>
+                    <div class="foto-producto">
+                        <img src="imagenes/collar_3.jpg" alt="Collar Sunset">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Collar Sunset</h3>
+                        <p class="producto-descripcion">Cadena sutil con cuenta de colores cálidos que capturan la esencia del atardecer. Elegancia discreta para el día a día.</p>
+                        <p class="precio">$32.500</p>
+                    </div>
+                </div>
+
+                <div class="producto" data-id="4" data-categoria="collares">
+                    <span class="categoria-badge">Collar</span>
+                    <div class="foto-producto">
+                        <img src="imagenes/collar_4.jpg" alt="Cadena Perla">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Cadena Perla</h3>
+                        <p class="producto-descripcion">Collar clásico con perla central y cadena en oro. Una joya atemporal que añade sofisticación a cualquier outfit.</p>
+                        <p class="precio">$34.000</p>
+                    </div>
+                </div>
+
+                <div class="producto" data-id="5" data-categoria="collares">
+                    <span class="categoria-badge">Collar</span>
+                    <div class="foto-producto">
+                        <img src="imagenes/collar_5.jpg" alt="Cadena Turtle">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Cadena Turtle</h3>
+                        <p class="producto-descripcion">Collar fino con dije de estrella verde agua. Combina frescura marina con un toque de color vibrante.</p>
+                        <p class="precio">$30.000</p>
+                    </div>
+                </div>
+
+                <div class="producto" data-id="6" data-categoria="collares">
+                    <span class="categoria-badge">Collar</span>
+                    <div class="foto-producto">
+                        <img src="imagenes/collar_6.jpg" alt="Pearls Choker">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Pearls Choker</h3>
+                        <p class="producto-descripcion">Gargantilla de perlas cultivadas con broche ajustable. Perfecta para eventos elegantes y ocasiones especiales.</p>
+                        <p class="precio">$29.500</p>
+                    </div>
+                </div>
+
+                <!-- ANILLOS -->
+                <div class="producto" data-id="7" data-categoria="anillos">
+                    <span class="categoria-badge">Anillo</span>
+                    <div class="foto-producto">
+                        <img src="imagenes/anillo_1.jpg" alt="Anillo Pearls">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Anillo Pearls</h3>
+                        <p class="producto-descripcion">Anillo delicado con línea de micro perlas incrustadas. Diseño elegante en baño de oro para uso diario.</p>
+                        <p class="precio">$22.500</p>
+                    </div>
+                </div>
+
+                <div class="producto" data-id="8" data-categoria="anillos">
+                    <span class="categoria-badge">Anillo</span>
+                    <div class="foto-producto">
+                        <img src="imagenes/anillo_2.jpg" alt="Anillo Rainbow">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Anillo Rainbow</h3>
+                        <p class="producto-descripcion">Aro simple con detalle de bolitas de oro. Minimalista y versátil, ideal para combinar con otros anillos.</p>
+                        <p class="precio">$23.500</p>
+                    </div>
+                </div>
+
+                <div class="producto" data-id="9" data-categoria="anillos">
+                    <span class="categoria-badge">Anillo</span>
+                    <div class="foto-producto">
+                        <img src="imagenes/anillo_3.jpg" alt="Anillo Triple">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Anillo Triple</h3>
+                        <p class="producto-descripcion">Set de tres anillos apilables en oro. Diseño texturizado que aporta dimensión y personalidad a tus manos.</p>
+                        <p class="precio">$25.800</p>
+                    </div>
+                </div>
+
+                <div class="producto" data-id="10" data-categoria="anillos">
+                    <span class="categoria-badge">Anillo</span>
+                    <div class="foto-producto">
+                        <img src="imagenes/anillo_4.jpg" alt="Anillo Jade">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Anillo Jade</h3>
+                        <p class="producto-descripcion">Anillo fino con piedra verde jade. Pieza única que combina tradición con diseño contemporáneo.</p>
+                        <p class="precio">$24.000</p>
+                    </div>
+                </div>
+
+                <div class="producto" data-id="11" data-categoria="anillos">
+                    <span class="categoria-badge">Anillo</span>
+                    <div class="foto-producto">
+                        <img src="imagenes/anillo_5.jpg" alt="Anillo Gold">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Anillo Gold</h3>
+                        <p class="producto-descripcion">Anillo sello con diseño radial grabado. Statement piece que refleja luz y personalidad en cada movimiento.</p>
+                        <p class="precio">$21.200</p>
+                    </div>
+                </div>
+
+                <div class="producto" data-id="12" data-categoria="anillos">
+                    <span class="categoria-badge">Anillo</span>
+                    <div class="foto-producto">
+                        <img src="imagenes/anillo_6.jpg" alt="Anillo Seashell">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Anillo Seashell</h3>
+                        <p class="producto-descripcion">Anillo con concha marina natural incrustada. Lleva la esencia del océano en tus dedos con este diseño bohemio.</p>
+                        <p class="precio">$26.800</p>
+                    </div>
+                </div>
+
+                <!-- AROS -->
+                <div class="producto" data-id="13" data-categoria="aros">
+                    <span class="categoria-badge">Aros</span>
+                    <div class="foto-producto">
+                        <img src="imagenes/aros_1.jpg" alt="Aros Gota">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Aros Gota</h3>
+                        <p class="producto-descripcion">Aros tipo huggie con detalle colgante. Cierre seguro y diseño sofisticado que realza tu rostro.</p>
+                        <p class="precio">$24.200</p>
+                    </div>
+                </div>
+
+                <div class="producto" data-id="14" data-categoria="aros">
+                    <span class="categoria-badge">Aros</span>
+                    <div class="foto-producto">
+                        <img src="imagenes/aros_2.jpg" alt="Aros Perla">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Aros Perla</h3>
+                        <p class="producto-descripcion">Clásicos aros con perla cultivada. Elegancia pura y atemporal para cualquier ocasión formal o casual.</p>
+                        <p class="precio">$21.500</p>
+                    </div>
+                </div>
+
+                <div class="producto" data-id="15" data-categoria="aros">
+                    <span class="categoria-badge">Aros</span>
+                    <div class="foto-producto">
+                        <img src="imagenes/aros_3.jpg" alt="Aros Colgantes">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Aros Colgantes</h3>
+                        <p class="producto-descripcion">Aros largos con cadena delgada y circonita. Movimiento y brillo que captura la luz con cada giro.</p>
+                        <p class="precio">$26.000</p>
+                    </div>
+                </div>
+
+                <div class="producto" data-id="16" data-categoria="aros">
+                    <span class="categoria-badge">Aros</span>
+                    <div class="foto-producto">
+                        <img src="imagenes/aros_4.jpg" alt="Aros Heart">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Aros Heart</h3>
+                        <p class="producto-descripcion">Mini argollas con cierre de presión. Diseño minimalista y cómodo para uso diario sin irritaciones.</p>
+                        <p class="precio">$23.800</p>
+                    </div>
+                </div>
+
+                <div class="producto" data-id="17" data-categoria="aros">
+                    <span class="categoria-badge">Aros</span>
+                    <div class="foto-producto">
+                        <img src="imagenes/aros_5.jpg" alt="Aros Flower">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Aros Flower</h3>
+                        <p class="producto-descripcion">Aros con diseño floral tridimensional. Pieza artística que combina delicadeza con impacto visual.</p>
+                        <p class="precio">$25.500</p>
+                    </div>
+                </div>
+
+                <div class="producto" data-id="18" data-categoria="aros">
+                    <span class="categoria-badge">Aros</span>
+                    <div class="foto-producto">
+                        <img src="imagenes/aros_6.jpg" alt="Aros Green">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Aros Green</h3>
+                        <p class="producto-descripcion">Aros colgantes con piedra verde esmeralda. Toque de color que añade frescura a tu look.</p>
+                        <p class="precio">$22.900</p>
+                    </div>
+                </div>
+
+                <!-- PULSERAS -->
+                <div class="producto" data-id="19" data-categoria="pulseras">
+                    <span class="categoria-badge">Pulsera</span>
+                    <div class="foto-producto">
+                        <img src="imagenes/pulsera_1.jpg" alt="Pulsera Beach Vibes">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Pulsera Beach Vibes</h3>
+                        <p class="producto-descripcion">Brazalete delgado con dije de perla y círculo dorado. Estilo playero y relajado para el verano.</p>
+                        <p class="precio">$19.800</p>
+                    </div>
+                </div>
+
+                <div class="producto" data-id="20" data-categoria="pulseras">
+                    <span class="categoria-badge">Pulsera</span>
+                    <div class="foto-producto">
+                        <img src="imagenes/pulsera_2.jpg" alt="Pulsera Arcoiris">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Pulsera Arcoiris</h3>
+                        <p class="producto-descripcion">Pulsera de cuentas multicolor con cierres ajustables. Diversión y color para tu muñeca.</p>
+                        <p class="precio">$21.000</p>
+                    </div>
+                </div>
+
+                <div class="producto" data-id="21" data-categoria="pulseras">
+                    <span class="categoria-badge">Pulsera</span>
+                    <div class="foto-producto">
+                        <img src="imagenes/pulsera_3.jpg" alt="Pulsera Diamonds">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Pulsera Diamonds</h3>
+                        <p class="producto-descripcion">Brazalete con circonitas brillantes tipo tenis. Elegancia deportiva que brilla con cada movimiento.</p>
+                        <p class="precio">$23.200</p>
+                    </div>
+                </div>
+
+                <div class="producto" data-id="22" data-categoria="pulseras">
+                    <span class="categoria-badge">Pulsera</span>
+                    <div class="foto-producto">
+                        <img src="imagenes/pulsera_4.jpg" alt="Pulsera Pearls">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Pulsera Pearls</h3>
+                        <p class="producto-descripcion">Pulsera de perlas naturales con cierre de seguridad. Clásica y refinada para ocasiones especiales.</p>
+                        <p class="precio">$20.500</p>
+                    </div>
+                </div>
+
+                <div class="producto" data-id="23" data-categoria="pulseras">
+                    <span class="categoria-badge">Pulsera</span>
+                    <div class="foto-producto">
+                        <img src="imagenes/pulsera_5.jpg" alt="Pulsera Fish">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Pulsera Fish</h3>
+                        <p class="producto-descripcion">Cadena simple con barra vertical dorada. Minimalista y moderna, perfecta para layering.</p>
+                        <p class="precio">$22.800</p>
+                    </div>
+                </div>
+
+                <div class="producto" data-id="24" data-categoria="pulseras">
+                    <span class="categoria-badge">Pulsera</span>
+                    <div class="foto-producto">
+                        <img src="imagenes/pulsera_6.jpg" alt="Pulsera White Cruz">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Pulsera White Cruz</h3>
+                        <p class="producto-descripcion">Brazalete tejido con perla central. Diseño bohemio que combina tradición con frescura.</p>
+                        <p class="precio">$24.500</p>
+                    </div>
+                </div>
+
+                <!-- TOBILLERAS -->
+                <div class="producto" data-id="25" data-categoria="tobilleras">
+                    <span class="categoria-badge">Tobillera</span>
+                    <div class="foto-producto">
+                        <img src="imagenes/tobi_1.jpg" alt="Tobillera Pearl">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Tobillera Pearl</h3>
+                        <p class="producto-descripcion">Tobillera delgada con perla flotante. Elegancia sutil que añade un toque especial a tus tobillos.</p>
+                        <p class="precio">$25.200</p>
+                    </div>
+                </div>
+
+                <div class="producto" data-id="26" data-categoria="tobilleras">
+                    <span class="categoria-badge">Tobillera</span>
+                    <div class="foto-producto">
+                        <img src="imagenes/tobi_2.jpg" alt="Tobillera Star">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Tobillera Star</h3>
+                        <p class="producto-descripcion">Cadena con colgante de estrella. Detalle celestial perfecto para looks veraniegos.</p>
+                        <p class="precio">$22.000</p>
+                    </div>
+                </div>
+
+                <div class="producto" data-id="27" data-categoria="tobilleras">
+                    <span class="categoria-badge">Tobillera</span>
+                    <div class="foto-producto">
+                        <img src="imagenes/tobi_3.jpg" alt="Tobillera White Dots">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Tobillera White Dots</h3>
+                        <p class="producto-descripcion">Cadena simple con cuentas blancas espaciadas. Minimalista y versátil para la playa o el día.</p>
+                        <p class="precio">$18.000</p>
+                    </div>
+                </div>
+
+                <div class="producto" data-id="28" data-categoria="tobilleras">
+                    <span class="categoria-badge">Tobillera</span>
+                    <div class="foto-producto">
+                        <img src="imagenes/tobi_4.jpg" alt="Tobillera Pearls">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Tobillera Pearls</h3>
+                        <p class="producto-descripcion">Doble cadena con perlas graduadas. Sofisticación playera para ocasiones especiales.</p>
+                        <p class="precio">$23.500</p>
+                    </div>
+                </div>
+
+                <div class="producto" data-id="29" data-categoria="tobilleras">
+                    <span class="categoria-badge">Tobillera</span>
+                    <div class="foto-producto">
+                        <img src="imagenes/tobi_5.jpg" alt="Tobillera Gold">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Tobillera Gold</h3>
+                        <p class="producto-descripcion">Cadena dorada ajustable con cierre extendido. Elegancia simple que combina con todo.</p>
+                        <p class="precio">$21.800</p>
+                    </div>
+                </div>
+
+                <div class="producto" data-id="30" data-categoria="tobilleras">
+                    <span class="categoria-badge">Tobillera</span>
+                    <div class="foto-producto">
+                        <img src="imagenes/tobi_6.jpg" alt="Tobillera Braids">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Tobillera Braids</h3>
+                        <p class="producto-descripcion">Cadena trenzada con detalle de perlas. Textura y movimiento para un look bohemio chic.</p>
+                        <p class="precio">$20.200</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MENSAJE SIN RESULTADOS -->
+            <div class="sin-resultados">
+                <h3>No se encontraron productos</h3>
+                <p>Probá con otra categoría</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Silver Sea</h3>
+                    <p>Joyas exclusivas que cuentan tu historia. Diseños únicos hechos con amor y dedicación.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <p>📍 Playa Grande, Mar del Plata</p>
+                    <p>📧 info@silversea.com.ar</p>
+                    <p>📱 +54 9 223 555-1234</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Navegación</h3>
+                    <a href="index.html">Inicio</a>
+                    <a href="productos.html">Productos</a>
+                    <a href="promociones.html">Promociones</a>
+                    <a href="nosotros.html">Nosotros</a>
+                    <a href="contacto.html">Contacto</a>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Seguinos</h3>
+                    <p>Conectate con nosotros en redes sociales</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="WhatsApp">💬</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Silver Sea. Todos los derechos reservados. | Diseñado con 💖 en Mar del Plata</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Menú móvil
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navMenu = document.querySelector('.nav-menu');
+
+        menuToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            menuToggle.classList.toggle('active');
+        });
+
+        document.querySelectorAll('.nav-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                menuToggle.classList.remove('active');
+            });
+        });
+
+        // Filtrado de productos
+        function filtrarCategoria(categoria) {
+            const productos = document.querySelectorAll('.producto');
+            const botones = document.querySelectorAll('.btn-categoria');
+            const sinResultados = document.querySelector('.sin-resultados');
+            const contador = document.getElementById('contador-productos');
+            let productosVisibles = 0;
+
+            // Actualizar botones activos
+            botones.forEach(btn => btn.classList.remove('activo'));
+            event.target.classList.add('activo');
+
+            // Filtrar productos
+            productos.forEach(producto => {
+                const categoriaProducto = producto.getAttribute('data-categoria');
+                
+                if (categoria === 'todas' || categoriaProducto === categoria) {
+                    producto.classList.remove('oculto');
+                    productosVisibles++;
+                } else {
+                    producto.classList.add('oculto');
+                }
+            });
+
+            // Actualizar contador
+            contador.textContent = productosVisibles;
+
+            // Mostrar mensaje si no hay resultados
+            if (productosVisibles === 0) {
+                sinResultados.classList.add('mostrar');
+            } else {
+                sinResultados.classList.remove('mostrar');
+            }
+        }
+
+        // Animación suave al cargar
+        document.addEventListener('DOMContentLoaded', () => {
+            const productos = document.querySelectorAll('.producto');
+            productos.forEach((producto, index) => {
+                setTimeout(() => {
+                    producto.style.opacity = '0';
+                    producto.style.transform = 'translateY(20px)';
+                    producto.style.transition = 'all 0.5s ease';
+                    
+                    setTimeout(() => {
+                        producto.style.opacity = '1';
+                        producto.style.transform = 'translateY(0)';
+                    }, 50);
+                }, index * 50);
+            });
+        });
+    </script>
+</body>
+</html>
